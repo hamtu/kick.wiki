@@ -1,4 +1,4 @@
-
+[Home](./home)
 Data items for components
 ``` javascript
 {options: [{
