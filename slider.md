@@ -1,3 +1,5 @@
+
+Data items for components
 ``` javascript
 {options: [{
     label: '1 week',
