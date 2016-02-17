@@ -1,2 +1,2 @@
 **List of React.js Components**
-* [Slider](./slider)
+* [Slider](./Component---Slider)
